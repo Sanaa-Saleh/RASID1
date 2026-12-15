@@ -159,7 +159,7 @@ app.add_middleware(
 # 5. System Status
 # ==========================================
 
-@app.get("/")
+@app.get("/api/status")
 def home():
 
     return {
@@ -702,3 +702,4 @@ app.mount(
     ),
     name="frontend"
 )
+
